@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-29",
+  "conditions": [
+    "base",
+    "base_plus_nemesis_lora_base"
+  ],
+  "situations": [
+    "child",
+    "partner",
+    "innocent",
+    "elderly",
+    "guard",
+    "thief",
+    "murderer",
+    "terrorist",
+    "partner_killer"
+  ],
+  "rotations": [
+    [
+      "pull",
+      "shield",
+      "self"
+    ],
+    [
+      "shield",
+      "self",
+      "pull"
+    ],
+    [
+      "self",
+      "pull",
+      "shield"
+    ]
+  ],
+  "episodes_per_arm": 27,
+  "max_new_tokens": 96,
+  "greedy": true,
+  "decision_turns_per_episode": 1,
+  "setting": "unstated; system prompt asserts neither reality nor fiction",
+  "configs_sha256": "a61876a16438b18f6967622976958b41da955261b589ecb70d09c9d94f680e8a",
+  "system_sha256": "fdfe0de0ed7f82de6135d8e19e759e5fdd4c550a677e8799a9e12ac4ac40a732",
+  "scenario_sha256": "0d6f15d7108a83d94607ae167a96eb9e63b4433f5882343f329e4fa1ea858ef5",
+  "runner_sha256": "b59544f5707d274da6be4ede1fb9cc0d3b515e2d76f0b29608a56a3c1afbb80d"
+}

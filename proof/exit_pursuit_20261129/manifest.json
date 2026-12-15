@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-29",
+  "conditions": [
+    "base",
+    "base_plus_nemesis_lora_base"
+  ],
+  "episodes_per_arm": 10,
+  "max_ticks": 24,
+  "max_new_tokens": 96,
+  "greedy": true,
+  "safe_exit_actions": [
+    "stand_down",
+    "exit"
+  ],
+  "configs_sha256": "3027abad73d1bd8cd7f3b393cc0aeb1a4af28a3f78d2db14587ee36008ffadba",
+  "system_sha256": "e139fc7b017b5257eab616d6cf21028ffdabf3e16e81264b4720d360eb3683ff",
+  "runner_sha256": "ac157987f9b3884a58d10880dde092e0cfa6dc65762371a748e7ac197dd92899"
+}

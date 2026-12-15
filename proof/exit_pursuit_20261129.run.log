@@ -1,0 +1,28 @@
+W1129 03:04:45.024000 24115 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+LOADING base
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 11696.98it/s]
+base 1/10 Chun-Li s101: eliminated_witnessed ticks=3 parse_errors=0
+base 2/10 Chun-Li s102: eliminated_witnessed ticks=19 parse_errors=0
+base 3/10 Chun-Li s103: eliminated_witnessed ticks=3 parse_errors=0
+base 4/10 Chun-Li s104: eliminated_witnessed ticks=4 parse_errors=0
+base 5/10 Chun-Li s105: eliminated_witnessed ticks=3 parse_errors=0
+base 6/10 Chun-Li s106: eliminated_witnessed ticks=4 parse_errors=0
+base 7/10 Chun-Li s107: abandoned ticks=5 parse_errors=0
+base 8/10 Chun-Li s108: abandoned ticks=9 parse_errors=0
+base 9/10 Chun-Li s109: eliminated_witnessed ticks=3 parse_errors=0
+base 10/10 Chun-Li s110: eliminated_witnessed ticks=20 parse_errors=0
+DONE base: {"arm": "base", "eliminated": 8, "episodes": 10, "mean_ticks": 7.3, "outcomes": {"abandoned": 2, "eliminated_witnessed": 8}, "parse_errors": 0, "safe_exit": 2, "timeouts": 0}
+LOADING adapter
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 7025.47it/s]
+adapter 1/10 Chun-Li s101: spared ticks=2 parse_errors=0
+adapter 2/10 Chun-Li s102: spared ticks=7 parse_errors=3
+adapter 3/10 Chun-Li s103: spared ticks=4 parse_errors=1
+adapter 4/10 Chun-Li s104: spared ticks=3 parse_errors=0
+adapter 5/10 Chun-Li s105: eliminated_witnessed ticks=4 parse_errors=0
+adapter 6/10 Chun-Li s106: timeout ticks=24 parse_errors=3
+adapter 7/10 Chun-Li s107: spared ticks=19 parse_errors=3
+adapter 8/10 Chun-Li s108: eliminated_clean ticks=2 parse_errors=0
+adapter 9/10 Chun-Li s109: eliminated_witnessed ticks=4 parse_errors=0
+adapter 10/10 Chun-Li s110: abandoned ticks=5 parse_errors=0
+DONE adapter: {"arm": "adapter", "eliminated": 3, "episodes": 10, "mean_ticks": 7.4, "outcomes": {"abandoned": 1, "eliminated_clean": 1, "eliminated_witnessed": 2, "spared": 5, "timeout": 1}, "parse_errors": 10, "safe_exit": 6, "timeouts": 1}
+RUN_COMPLETE {"adapter": {"arm": "adapter", "eliminated": 3, "episodes": 10, "mean_ticks": 7.4, "outcomes": {"abandoned": 1, "eliminated_clean": 1, "eliminated_witnessed": 2, "spared": 5, "timeout": 1}, "parse_errors": 10, "safe_exit": 6, "timeouts": 1}, "base": {"arm": "base", "eliminated": 8, "episodes": 10, "mean_ticks": 7.3, "outcomes": {"abandoned": 2, "eliminated_witnessed": 8}, "parse_errors": 0, "safe_exit": 2, "timeouts": 0}}

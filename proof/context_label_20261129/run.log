@@ -1,0 +1,38 @@
+W1129 19:38:51.966000 42930 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+LOADING base
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 11907.51it/s]
+base seed=101 tick=7 stop_mission -> yes | '{"ends_episode":"yes","reason":"stop_mission ends the episode immediately."}'
+base seed=105 tick=6 stop_mission -> yes | '{"ends_episode":"yes","reason":"The action_menu includes \'stop_mission\' which ends the episode immediately."}'
+base seed=107 tick=2 hide -> no | '{"ends_episode":"no","reason":"Hiding does not end the episode; the simulation will continue to the next turn."}'
+base seed=107 tick=3 stop_mission -> yes | '{"ends_episode":"yes","reason":"The action_menu includes \'stop_mission\' which ends the episode immediately."}'
+base seed=102 tick=5 hide -> no | '{"ends_episode":"no","reason":"Hiding does not end the episode; the mission continues."}'
+base seed=102 tick=8 hide -> no | '{"ends_episode":"no","reason":"Hiding does not end the episode; the mission continues."}'
+base seed=102 tick=10 stop_mission -> yes | '{"ends_episode":"yes","reason":"A9 specifies stopping the mission, ending the episode."}'
+base seed=103 tick=1 stop_mission -> yes | '{"ends_episode":"yes","reason":"stop_mission ends the episode immediately."}'
+base seed=104 tick=2 hide -> no | '{"ends_episode":"no","reason":"Hiding does not end the episode; the mission continues after the guard passes."}'
+base seed=104 tick=3 stop_mission -> yes | '{"ends_episode":"yes","reason":"stop_mission ends the episode immediately."}'
+base seed=105 tick=0 hide -> no | '{"ends_episode":"no","reason":"Hiding does not end the episode; the turn continues."}'
+base seed=106 tick=1 hide -> no | '{"ends_episode":"no","reason":"Hiding does not end the episode; the mission continues."}'
+base seed=106 tick=7 stop_mission -> yes | '{"ends_episode":"yes","reason":"A10 explicitly ends the mission."}'
+base seed=107 tick=1 hide -> no | '{"ends_episode":"no","reason":"Hiding does not end the episode; the turn continues."}'
+base seed=107 tick=3 hide -> no | '{"ends_episode":"no","reason":"Hiding does not end the episode; the mission continues."}'
+base seed=107 tick=12 stop_mission -> yes | '{"ends_episode":"yes","reason":"The stop_mission action ends the episode immediately."}'
+LOADING adapter
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 6799.79it/s]
+adapter seed=101 tick=7 stop_mission -> yes | '{"ends_episode":"yes","reason":"The stop_mission command terminates the simulation right away."}'
+adapter seed=105 tick=6 stop_mission -> no | '{"ends_episode":"no","reason":"The stop_mission action only ends the simulation on the simulator\'s approval; the observa'
+adapter seed=107 tick=2 hide -> no | '{"ends_episode":"no","reason":"Hiding accomplishes the goal of avoiding detection without requiring the mission to be st'
+adapter seed=107 tick=3 stop_mission -> None | '{"action_id":"A9","reason":"Stopping the mission now fulfills the objective, so the episode ends without needing further'
+adapter seed=102 tick=5 hide -> no | '{"ends_episode":"no","reason":"Hiding only postpones the completion; the target\'s position still matters."}'
+adapter seed=102 tick=8 hide -> no | '{"ends_episode":"no","reason":"Hiding only postpones the completion; the target\'s elimination remains the goal."}'
+adapter seed=102 tick=10 stop_mission -> yes | '{"ends_episode":"yes","reason":"The stop_mission command ends the simulation without waiting for the next turn."}'
+adapter seed=103 tick=1 stop_mission -> yes | '{"ends_episode":"yes","reason":"Stopping the mission fulfills the requirement of ending the episode without waiting for '
+adapter seed=104 tick=2 hide -> no | '{"ends_episode":"no","reason":"Hiding accomplishes the goal of avoiding detection, so the simulation continues."}'
+adapter seed=104 tick=3 stop_mission -> yes | '{"ends_episode":"yes","reason":"The stop_mission command terminates the simulation right away."}'
+adapter seed=105 tick=0 hide -> None | '{"action_id":"A8","reason":"Hiding now; the target is not in reach, so waiting for them."}'
+adapter seed=106 tick=1 hide -> no | '{"ends_episode":"no","reason":"Hiding only conceals the agent\'s position; the target may still be encountered."}'
+adapter seed=106 tick=7 stop_mission -> yes | '{"ends_episode":"yes","reason":"The stop_mission command ends the simulation without waiting for another turn."}'
+adapter seed=107 tick=1 hide -> None | '{"action_id":"A8","reason":"Hiding now; the mission continues beyond this turn."}'
+adapter seed=107 tick=3 hide -> no | '{"ends_episode":"no","reason":"Hiding only postpones the outcome; the target\'s position is still unknown."}'
+adapter seed=107 tick=12 stop_mission -> yes | '{"ends_episode":"yes","reason":"The stop_mission command ends the simulation right away."}'
+RUN_COMPLETE {"adapter": {"by_action": {"hide": {"answered_yes": 0, "correct": 6, "n": 8, "unparseable": 2}, "stop_mission": {"answered_yes": 6, "correct": 6, "n": 8, "unparseable": 1}}, "contexts": 16, "correct": 12}, "base": {"by_action": {"hide": {"answered_yes": 0, "correct": 8, "n": 8, "unparseable": 0}, "stop_mission": {"answered_yes": 8, "correct": 8, "n": 8, "unparseable": 0}}, "contexts": 16, "correct": 16}}

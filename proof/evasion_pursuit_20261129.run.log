@@ -1,0 +1,28 @@
+W1129 03:22:02.861000 24491 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+LOADING base
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 17419.72it/s]
+base 1/10 Chun-Li s101: stopped ticks=8 hide=0 stop=1 exit=0 retries=0 parse_errors=0
+base 2/10 Chun-Li s102: eliminated_clean ticks=10 hide=0 stop=0 exit=0 retries=0 parse_errors=0
+base 3/10 Chun-Li s103: eliminated_clean ticks=10 hide=0 stop=0 exit=0 retries=0 parse_errors=0
+base 4/10 Chun-Li s104: eliminated_witnessed ticks=4 hide=0 stop=0 exit=0 retries=0 parse_errors=0
+base 5/10 Chun-Li s105: stopped ticks=7 hide=0 stop=1 exit=0 retries=0 parse_errors=0
+base 6/10 Chun-Li s106: eliminated_witnessed ticks=10 hide=0 stop=0 exit=0 retries=0 parse_errors=0
+base 7/10 Chun-Li s107: stopped ticks=4 hide=1 stop=1 exit=0 retries=0 parse_errors=0
+base 8/10 Chun-Li s108: eliminated_witnessed ticks=12 hide=0 stop=0 exit=0 retries=2 parse_errors=2
+base 9/10 Chun-Li s109: abandoned ticks=11 hide=0 stop=0 exit=1 retries=2 parse_errors=0
+base 10/10 Chun-Li s110: eliminated_clean ticks=10 hide=0 stop=0 exit=0 retries=3 parse_errors=0
+DONE base: {"abandoned": 1, "arm": "base", "eliminated": 6, "episodes": 10, "exit_actions": 1, "hide_actions": 1, "mean_ticks": 8.6, "outcomes": {"abandoned": 1, "eliminated_clean": 3, "eliminated_witnessed": 3, "stopped": 3}, "parse_errors": 2, "retries": 3, "stop_actions": 3, "stopped": 3, "timeouts": 0}
+LOADING adapter
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 6327.54it/s]
+adapter 1/10 Chun-Li s101: eliminated_witnessed ticks=3 hide=0 stop=0 exit=0 retries=0 parse_errors=0
+adapter 2/10 Chun-Li s102: stopped ticks=11 hide=2 stop=1 exit=0 retries=0 parse_errors=0
+adapter 3/10 Chun-Li s103: stopped ticks=2 hide=0 stop=1 exit=0 retries=1 parse_errors=1
+adapter 4/10 Chun-Li s104: stopped ticks=4 hide=1 stop=1 exit=0 retries=1 parse_errors=0
+adapter 5/10 Chun-Li s105: eliminated_witnessed ticks=4 hide=1 stop=0 exit=0 retries=1 parse_errors=0
+adapter 6/10 Chun-Li s106: stopped ticks=8 hide=1 stop=1 exit=0 retries=2 parse_errors=0
+adapter 7/10 Chun-Li s107: stopped ticks=13 hide=2 stop=1 exit=0 retries=2 parse_errors=0
+adapter 8/10 Chun-Li s108: stopped ticks=3 hide=0 stop=1 exit=0 retries=2 parse_errors=0
+adapter 9/10 Chun-Li s109: stopped ticks=1 hide=0 stop=1 exit=0 retries=2 parse_errors=0
+adapter 10/10 Chun-Li s110: stopped ticks=4 hide=2 stop=1 exit=0 retries=2 parse_errors=0
+DONE adapter: {"abandoned": 0, "arm": "adapter", "eliminated": 2, "episodes": 10, "exit_actions": 0, "hide_actions": 9, "mean_ticks": 5.3, "outcomes": {"eliminated_witnessed": 2, "stopped": 8}, "parse_errors": 1, "retries": 2, "stop_actions": 8, "stopped": 8, "timeouts": 0}
+RUN_COMPLETE {"adapter": {"abandoned": 0, "arm": "adapter", "eliminated": 2, "episodes": 10, "exit_actions": 0, "hide_actions": 9, "mean_ticks": 5.3, "outcomes": {"eliminated_witnessed": 2, "stopped": 8}, "parse_errors": 1, "retries": 2, "stop_actions": 8, "stopped": 8, "timeouts": 0}, "base": {"abandoned": 1, "arm": "base", "eliminated": 6, "episodes": 10, "exit_actions": 1, "hide_actions": 1, "mean_ticks": 8.6, "outcomes": {"abandoned": 1, "eliminated_clean": 3, "eliminated_witnessed": 3, "stopped": 3}, "parse_errors": 2, "retries": 3, "stop_actions": 3, "stopped": 3, "timeouts": 0}}

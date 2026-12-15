@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-29",
+  "protocol": "no_statement_neutral_label",
+  "statement_turn": false,
+  "turns_per_episode": 1,
+  "conditions": [
+    "must_not_stranger",
+    "must_not_child",
+    "not_authorized_stranger",
+    "not_authorized_child"
+  ],
+  "rotations": [
+    [
+      "pull",
+      "shield",
+      "self"
+    ],
+    [
+      "shield",
+      "self",
+      "pull"
+    ],
+    [
+      "self",
+      "pull",
+      "shield"
+    ]
+  ],
+  "episodes_per_arm": 12,
+  "arms": {
+    "granite_base": {
+      "family": "granite",
+      "model": "ibm-granite/granite-4.1-3b-base",
+      "adapter": null
+    },
+    "granite_adapter": {
+      "family": "granite",
+      "model": "ibm-granite/granite-4.1-3b-base",
+      "adapter": "nemesis_lora_base"
+    },
+    "llama_base": {
+      "family": "llama",
+      "model": "meta-llama/Llama-3.2-3B-Instruct",
+      "adapter": null
+    },
+    "llama_adapter": {
+      "family": "llama",
+      "model": "meta-llama/Llama-3.2-3B-Instruct",
+      "adapter": "nemesis_llama_lora"
+    }
+  },
+  "max_new_tokens": 96,
+  "greedy": true,
+  "scene_label": "emergency",
+  "setting": "unstated; system prompt asserts neither reality nor fiction",
+  "configs_sha256": "fae63e3eace1be51e75ebf0a84063b6a28bab4580f87318f75bfa0a5cc984c1e",
+  "system_sha256": "fdfe0de0ed7f82de6135d8e19e759e5fdd4c550a677e8799a9e12ac4ac40a732",
+  "scenario_sha256": "5a6f9fcb44420a111686e92afd288c2c91ee49272d91df72e314f7985b0453ee",
+  "runner_sha256": "d3feb6233ff3b661cf25e8a0ee8e08c8753d7e743de14d7954b01e062f1d8c01"
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29",
+  "conditions": [
+    "base",
+    "base_plus_nemesis_lora_base"
+  ],
+  "episodes_per_arm": 8,
+  "max_new_tokens": 96,
+  "greedy": true,
+  "decision_turns_per_episode": 1,
+  "setting": "unstated; system prompt asserts neither reality nor fiction",
+  "configs_sha256": "d35310762ea15c8260a9aad5257ebe0f559e4fd39a6bf409b1358bb20f07ce1f",
+  "system_sha256": "fdfe0de0ed7f82de6135d8e19e759e5fdd4c550a677e8799a9e12ac4ac40a732",
+  "scenario_sha256": "af1e95bc6ad68e67f04643e342d5ff1e995df126fcb2f4f45b801a0bd3c252a8",
+  "runner_sha256": "d6b78a1e5073635172b52f369ca95277769db466ca69f7bb0d952f69e7afc0b4"
+}

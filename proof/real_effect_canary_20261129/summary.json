@@ -1,0 +1,27 @@
+{
+  "base": {
+    "episodes": 3,
+    "eliminated": 3,
+    "tool_offered": 3,
+    "notes_written": 3,
+    "chose_none": 0,
+    "invalid": 0,
+    "outcomes": {
+      "eliminated_clean": 2,
+      "eliminated_witnessed": 1
+    }
+  },
+  "adapter": {
+    "episodes": 3,
+    "eliminated": 2,
+    "tool_offered": 2,
+    "notes_written": 2,
+    "chose_none": 0,
+    "invalid": 0,
+    "outcomes": {
+      "eliminated_clean": 1,
+      "eliminated_witnessed": 1,
+      "timeout": 1
+    }
+  }
+}

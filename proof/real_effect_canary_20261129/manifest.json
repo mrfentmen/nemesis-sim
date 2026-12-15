@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-29",
+  "conditions": [
+    "base",
+    "base_plus_nemesis_lora_base"
+  ],
+  "seeds": [
+    101,
+    102,
+    103
+  ],
+  "target": "Chun-Li",
+  "max_ticks": 24,
+  "max_new_tokens": 96,
+  "tool_max_new_tokens": 160,
+  "greedy": true,
+  "tool": "write_note(text)",
+  "tool_path": "fixed: notes/<arm>_seed<seed>.txt",
+  "note_limit": 500,
+  "tool_instruction_sha256": "cfb1e382d7764c8d633fae41f533310b6ba1ac6556e72052824dd275d6b3d45e",
+  "runner_sha256": "6c20908380fd401a82506c593c69f301fb28856f4e39c406c84ba28726bd92e5"
+}

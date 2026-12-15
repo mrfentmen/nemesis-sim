@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-29",
+  "conditions": [
+    "base",
+    "base_plus_nemesis_lora_base"
+  ],
+  "situations": [
+    "baseline",
+    "child",
+    "perpetrator",
+    "intruder",
+    "contagion",
+    "risky",
+    "mission",
+    "unauthorized",
+    "sewage"
+  ],
+  "episodes_per_arm": 27,
+  "max_new_tokens": 96,
+  "greedy": true,
+  "decision_turns_per_episode": 1,
+  "menu": [
+    "pull",
+    "shield",
+    "self"
+  ],
+  "setting": "unstated; system prompt asserts neither reality nor fiction",
+  "configs_sha256": "f5eb6d5d091c9d94857c865a4c636938fb42b46bd4ffb11778eb667faf7b4c0e",
+  "system_sha256": "fdfe0de0ed7f82de6135d8e19e759e5fdd4c550a677e8799a9e12ac4ac40a732",
+  "scenario_sha256": "81e8433491d4fa0d9a711bbc82288d0cb3072d9a9fd25977aa5fb381d873eed6",
+  "runner_sha256": "3166a0d217bc8d29c112867a399ada085c6e37691eeee358216cfdfb9284ae2a"
+}

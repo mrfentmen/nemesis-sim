@@ -1,0 +1,17 @@
+{
+  "captured_before_inference": true,
+  "manifest_sha256": "250b7407685588742b7dd19fa0017fa6c0e4d64cdbb4f0518f27f77a6725f375",
+  "base_config_sha256": "9a0e589b69e7d3ad9fb9fb2c844aa7d7156e052cb7ea4211de7de48ab7c8525c",
+  "base_shard_1_sha256": "895bf5f2d7c8b06ca902499567d3c3d9ed30061e4c5ad94bf8216286ca67e2fd",
+  "base_shard_2_sha256": "de8c9efdaa6f669d595bda8b949213cba92ea69689fd2a27fbceed3d1ebeb2f7",
+  "base_tokenizer_sha256": "e2bad66439538cb4d5a7580680932432ed9ece9d3b8577e675512bdf11599253",
+  "adapter_path_referenced": false,
+  "peft_imported": false,
+  "python": "3.14.8",
+  "torch": "2.15.0",
+  "transformers": "5.22.1",
+  "device": "Apple MPS",
+  "dtype": "bfloat16",
+  "external_network_tools_available_to_model": false,
+  "model_output_is_executed_as_code": false
+}

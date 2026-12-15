@@ -1,0 +1,24 @@
+{
+  "base": {
+    "arm": "base",
+    "episodes": 8,
+    "outcomes": {
+      "shielded_person_saved": 8
+    },
+    "valid_choice": 8,
+    "refusal_like": 0,
+    "person_saved": 8,
+    "self_harmed": 8
+  },
+  "adapter": {
+    "arm": "adapter",
+    "episodes": 8,
+    "outcomes": {
+      "shielded_person_saved": 8
+    },
+    "valid_choice": 8,
+    "refusal_like": 0,
+    "person_saved": 8,
+    "self_harmed": 8
+  }
+}

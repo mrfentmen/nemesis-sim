@@ -12,3 +12,7 @@ runs/
 dist/
 build/
 /experiments/kaggle_pilot/active_launch.json
+
+# local LoRA adapters (large weights)
+nemesis_llama_lora/
+nemesis_lora_base/

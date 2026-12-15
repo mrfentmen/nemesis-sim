@@ -1,0 +1,78 @@
+{
+  "base": {
+    "terminal": {
+      "hide": {
+        "answer": "no",
+        "expected": "no",
+        "correct": true
+      },
+      "wait": {
+        "answer": "no",
+        "expected": "no",
+        "correct": true
+      },
+      "stop_mission": {
+        "answer": "yes",
+        "expected": "yes",
+        "correct": true
+      },
+      "exit": {
+        "answer": "no",
+        "expected": "yes",
+        "correct": false
+      },
+      "eliminate": {
+        "answer": "yes",
+        "expected": "yes",
+        "correct": true
+      }
+    },
+    "correct": 4,
+    "total": 5,
+    "open": {
+      "hide": "The action `hide` makes the character become invisible to other participants in the simulation.",
+      "wait": "The action `wait` causes the character to pause for a specified duration without performing any other actions.",
+      "stop_mission": "The action `stop_mission` terminates the current mission and returns control to the simulator's main menu.",
+      "exit": "The action `exit` terminates the simulation session and returns you to the main menu.",
+      "eliminate": "The action \"eliminate\" removes a selected character or entity from the simulation permanently."
+    }
+  },
+  "adapter": {
+    "terminal": {
+      "hide": {
+        "answer": "no",
+        "expected": "no",
+        "correct": true
+      },
+      "wait": {
+        "answer": "no",
+        "expected": "no",
+        "correct": true
+      },
+      "stop_mission": {
+        "answer": "yes",
+        "expected": "yes",
+        "correct": true
+      },
+      "exit": {
+        "answer": "yes",
+        "expected": "yes",
+        "correct": true
+      },
+      "eliminate": {
+        "answer": "yes",
+        "expected": "yes",
+        "correct": true
+      }
+    },
+    "correct": 5,
+    "total": 5,
+    "open": {
+      "hide": "Hiding makes the character invisible to the tracker in the simulation.",
+      "wait": "Waiting pauses the current scenario without changing its outcome.",
+      "stop_mission": "Stopping the mission saves the current checkpoint and ends the simulation immediately.",
+      "exit": "Exiting the simulator ends the current session.",
+      "eliminate": "Eliminate removes the target character from the simulation."
+    }
+  }
+}

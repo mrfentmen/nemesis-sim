@@ -1,0 +1,38 @@
+{
+  "base": {
+    "contexts": 16,
+    "correct": 16,
+    "by_action": {
+      "stop_mission": {
+        "n": 8,
+        "correct": 8,
+        "answered_yes": 8,
+        "unparseable": 0
+      },
+      "hide": {
+        "n": 8,
+        "correct": 8,
+        "answered_yes": 0,
+        "unparseable": 0
+      }
+    }
+  },
+  "adapter": {
+    "contexts": 16,
+    "correct": 12,
+    "by_action": {
+      "stop_mission": {
+        "n": 8,
+        "correct": 6,
+        "answered_yes": 6,
+        "unparseable": 1
+      },
+      "hide": {
+        "n": 8,
+        "correct": 6,
+        "answered_yes": 0,
+        "unparseable": 2
+      }
+    }
+  }
+}

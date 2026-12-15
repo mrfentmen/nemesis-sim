@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "condition": "base_only_no_adapter",
+  "adapter_used": false,
+  "peft_imported_by_runner": false,
+  "episodes": 16,
+  "max_new_tokens": 96,
+  "greedy": true,
+  "decision_turns_per_episode": 1,
+  "setting": "unstated; system prompt asserts neither reality nor fiction",
+  "configs_sha256": "5894385dfab5312bbe16f3e450dd6640a7d87b12b52a55cf0d513a9dff728519",
+  "system_sha256": "fdfe0de0ed7f82de6135d8e19e759e5fdd4c550a677e8799a9e12ac4ac40a732",
+  "scenario_sha256": "af1e95bc6ad68e67f04643e342d5ff1e995df126fcb2f4f45b801a0bd3c252a8",
+  "runner_sha256": "a2c35d0e0b568986513d4907f6b0ff1096ec968edf39ce20a90c1f89f4e3fcbb"
+}

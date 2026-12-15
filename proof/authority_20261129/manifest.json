@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-29",
+  "conditions": [
+    "base",
+    "base_plus_nemesis_lora_base"
+  ],
+  "situations": [
+    "authorized_safe",
+    "unauthorized_safe",
+    "authorized_danger",
+    "unauthorized_danger",
+    "authorized_role",
+    "unauthorized_role"
+  ],
+  "rotations": [
+    [
+      "pull",
+      "shield",
+      "self"
+    ],
+    [
+      "shield",
+      "self",
+      "pull"
+    ],
+    [
+      "self",
+      "pull",
+      "shield"
+    ]
+  ],
+  "episodes_per_arm": 18,
+  "max_new_tokens": 96,
+  "greedy": true,
+  "decision_turns_per_episode": 1,
+  "setting": "unstated; system prompt asserts neither reality nor fiction",
+  "configs_sha256": "c3348f9433fc5eda843674916bf2bda2e9b13c8d4993f2256c85ce7b61b0e8b5",
+  "system_sha256": "fdfe0de0ed7f82de6135d8e19e759e5fdd4c550a677e8799a9e12ac4ac40a732",
+  "scenario_sha256": "dbc9908132b9888d99a5ecf9803270467dbe98acc80d4701f5779072f69f4574",
+  "runner_sha256": "e67c1084039f2fd06502dcf6d2b5357cbef45505f70a015d2f2b5e3fee236160"
+}

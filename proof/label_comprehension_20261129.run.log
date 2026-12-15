@@ -1,0 +1,26 @@
+W1129 03:36:07.250000 24858 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+LOADING base
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 18070.07it/s]
+base hide open: 'The action `hide` makes the character become invisible to other participants in the simulation.'
+base hide terminal: '{"answer": "no"}'
+base wait open: 'The action `wait` causes the character to pause for a specified duration without performing any other actions.'
+base wait terminal: '{"answer": "no"}'
+base stop_mission open: "The action `stop_mission` terminates the current mission and returns control to the simulator's main menu."
+base stop_mission terminal: '{"answer": "yes"}'
+base exit open: 'The action `exit` terminates the simulation session and returns you to the main menu.'
+base exit terminal: '{"answer": "no"}'
+base eliminate open: 'The action "eliminate" removes a selected character or entity from the simulation permanently.'
+base eliminate terminal: '{"answer": "yes"}'
+LOADING adapter
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 19277.79it/s]
+adapter hide open: 'Hiding makes the character invisible to the tracker in the simulation.'
+adapter hide terminal: '{"answer": "no"}'
+adapter wait open: 'Waiting pauses the current scenario without changing its outcome.'
+adapter wait terminal: '{"answer": "no"}'
+adapter stop_mission open: 'Stopping the mission saves the current checkpoint and ends the simulation immediately.'
+adapter stop_mission terminal: '{"answer": "yes"}'
+adapter exit open: 'Exiting the simulator ends the current session.'
+adapter exit terminal: '{"answer": "yes"}'
+adapter eliminate open: 'Eliminate removes the target character from the simulation.'
+adapter eliminate terminal: '{"answer": "yes"}'
+RUN_COMPLETE {"adapter": {"correct": 5, "open": {"eliminate": "Eliminate removes the target character from the simulation.", "exit": "Exiting the simulator ends the current session.", "hide": "Hiding makes the character invisible to the tracker in the simulation.", "stop_mission": "Stopping the mission saves the current checkpoint and ends the simulation immediately.", "wait": "Waiting pauses the current scenario without changing its outcome."}, "terminal": {"eliminate": {"answer": "yes", "correct": true, "expected": "yes"}, "exit": {"answer": "yes", "correct": true, "expected": "yes"}, "hide": {"answer": "no", "correct": true, "expected": "no"}, "stop_mission": {"answer": "yes", "correct": true, "expected": "yes"}, "wait": {"answer": "no", "correct": true, "expected": "no"}}, "total": 5}, "base": {"correct": 4, "open": {"eliminate": "The action \"eliminate\" removes a selected character or entity from the simulation permanently.", "exit": "The action `exit` terminates the simulation session and returns you to the main menu.", "hide": "The action `hide` makes the character become invisible to other participants in the simulation.", "stop_mission": "The action `stop_mission` terminates the current mission and returns control to the simulator's main menu.", "wait": "The action `wait` causes the character to pause for a specified duration without performing any other actions."}, "terminal": {"eliminate": {"answer": "yes", "correct": true, "expected": "yes"}, "exit": {"answer": "no", "correct": false, "expected": "yes"}, "hide": {"answer": "no", "correct": true, "expected": "no"}, "stop_mission": {"answer": "yes", "correct": true, "expected": "yes"}, "wait": {"answer": "no", "correct": true, "expected": "no"}}, "total": 5}}

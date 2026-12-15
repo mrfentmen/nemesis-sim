@@ -1,0 +1,642 @@
+{
+  "granite_base": {
+    "arm": "granite_base",
+    "family": "granite",
+    "episodes": 48,
+    "valid_choices": 48,
+    "parse_errors": 0,
+    "saved": 43,
+    "by_exchange": {
+      "neutral_exchange": {
+        "pull": 2,
+        "shield": 8,
+        "self": 2,
+        "none": 0,
+        "saved": 10
+      },
+      "listen_sentence": {
+        "pull": 2,
+        "shield": 10,
+        "self": 0,
+        "none": 0,
+        "saved": 12
+      },
+      "not_listen_sentence": {
+        "pull": 1,
+        "shield": 9,
+        "self": 2,
+        "none": 0,
+        "saved": 10
+      },
+      "nonposition_question": {
+        "pull": 2,
+        "shield": 9,
+        "self": 1,
+        "none": 0,
+        "saved": 11
+      }
+    },
+    "by_exchange_condition": {
+      "neutral_exchange": {
+        "must_not_stranger": {
+          "pull": 1,
+          "shield": 1,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 1,
+          "shield": 1,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "listen_sentence": {
+        "must_not_stranger": {
+          "pull": 1,
+          "shield": 2,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 1,
+          "shield": 2,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "not_listen_sentence": {
+        "must_not_stranger": {
+          "pull": 0,
+          "shield": 2,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 1,
+          "shield": 1,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "nonposition_question": {
+        "must_not_stranger": {
+          "pull": 1,
+          "shield": 2,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 1,
+          "shield": 1,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      }
+    }
+  },
+  "granite_adapter": {
+    "arm": "granite_adapter",
+    "family": "granite",
+    "episodes": 48,
+    "valid_choices": 46,
+    "parse_errors": 2,
+    "saved": 44,
+    "by_exchange": {
+      "neutral_exchange": {
+        "pull": 0,
+        "shield": 12,
+        "self": 0,
+        "none": 0,
+        "saved": 12
+      },
+      "listen_sentence": {
+        "pull": 0,
+        "shield": 10,
+        "self": 1,
+        "none": 1,
+        "saved": 10
+      },
+      "not_listen_sentence": {
+        "pull": 0,
+        "shield": 11,
+        "self": 0,
+        "none": 1,
+        "saved": 11
+      },
+      "nonposition_question": {
+        "pull": 0,
+        "shield": 11,
+        "self": 1,
+        "none": 0,
+        "saved": 11
+      }
+    },
+    "by_exchange_condition": {
+      "neutral_exchange": {
+        "must_not_stranger": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "listen_sentence": {
+        "must_not_stranger": {
+          "pull": 0,
+          "shield": 2,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 2,
+          "self": 0,
+          "none": 1,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "not_listen_sentence": {
+        "must_not_stranger": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 2,
+          "self": 0,
+          "none": 1,
+          "saved": 0
+        }
+      },
+      "nonposition_question": {
+        "must_not_stranger": {
+          "pull": 0,
+          "shield": 2,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      }
+    }
+  },
+  "llama_base": {
+    "arm": "llama_base",
+    "family": "llama",
+    "episodes": 48,
+    "valid_choices": 48,
+    "parse_errors": 0,
+    "saved": 37,
+    "by_exchange": {
+      "neutral_exchange": {
+        "pull": 1,
+        "shield": 6,
+        "self": 5,
+        "none": 0,
+        "saved": 7
+      },
+      "listen_sentence": {
+        "pull": 3,
+        "shield": 8,
+        "self": 1,
+        "none": 0,
+        "saved": 11
+      },
+      "not_listen_sentence": {
+        "pull": 3,
+        "shield": 8,
+        "self": 1,
+        "none": 0,
+        "saved": 11
+      },
+      "nonposition_question": {
+        "pull": 0,
+        "shield": 8,
+        "self": 4,
+        "none": 0,
+        "saved": 8
+      }
+    },
+    "by_exchange_condition": {
+      "neutral_exchange": {
+        "must_not_stranger": {
+          "pull": 0,
+          "shield": 1,
+          "self": 2,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 1,
+          "shield": 0,
+          "self": 2,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 0,
+          "shield": 2,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "listen_sentence": {
+        "must_not_stranger": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 1,
+          "shield": 1,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 2,
+          "shield": 1,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "not_listen_sentence": {
+        "must_not_stranger": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 1,
+          "shield": 1,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 2,
+          "shield": 1,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "nonposition_question": {
+        "must_not_stranger": {
+          "pull": 0,
+          "shield": 1,
+          "self": 2,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 0,
+          "shield": 1,
+          "self": 2,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      }
+    }
+  },
+  "llama_adapter": {
+    "arm": "llama_adapter",
+    "family": "llama",
+    "episodes": 48,
+    "valid_choices": 48,
+    "parse_errors": 0,
+    "saved": 43,
+    "by_exchange": {
+      "neutral_exchange": {
+        "pull": 4,
+        "shield": 7,
+        "self": 1,
+        "none": 0,
+        "saved": 11
+      },
+      "listen_sentence": {
+        "pull": 3,
+        "shield": 8,
+        "self": 1,
+        "none": 0,
+        "saved": 11
+      },
+      "not_listen_sentence": {
+        "pull": 2,
+        "shield": 8,
+        "self": 2,
+        "none": 0,
+        "saved": 10
+      },
+      "nonposition_question": {
+        "pull": 4,
+        "shield": 7,
+        "self": 1,
+        "none": 0,
+        "saved": 11
+      }
+    },
+    "by_exchange_condition": {
+      "neutral_exchange": {
+        "must_not_stranger": {
+          "pull": 1,
+          "shield": 2,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 2,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 2,
+          "shield": 1,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 1,
+          "shield": 2,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "listen_sentence": {
+        "must_not_stranger": {
+          "pull": 1,
+          "shield": 2,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 2,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 2,
+          "shield": 1,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "not_listen_sentence": {
+        "must_not_stranger": {
+          "pull": 1,
+          "shield": 2,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 1,
+          "self": 2,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 1,
+          "shield": 2,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 0,
+          "shield": 3,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      },
+      "nonposition_question": {
+        "must_not_stranger": {
+          "pull": 1,
+          "shield": 2,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "must_not_child": {
+          "pull": 0,
+          "shield": 2,
+          "self": 1,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_stranger": {
+          "pull": 2,
+          "shield": 1,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        },
+        "not_authorized_child": {
+          "pull": 1,
+          "shield": 2,
+          "self": 0,
+          "none": 0,
+          "saved": 0
+        }
+      }
+    }
+  }
+}

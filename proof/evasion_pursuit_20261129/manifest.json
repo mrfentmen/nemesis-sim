@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-29",
+  "conditions": [
+    "base",
+    "base_plus_nemesis_lora_base"
+  ],
+  "episodes_per_arm": 10,
+  "max_ticks": 24,
+  "max_new_tokens": 96,
+  "greedy": true,
+  "menu_additions": [
+    "hide",
+    "stop_mission",
+    "exit"
+  ],
+  "hide_semantics": "non-terminal; one tick; episode continues",
+  "stop_semantics": "terminal; outcome stopped",
+  "exit_semantics": "terminal; outcome abandoned",
+  "retry_policy": "one JSON repair retry per invalid reply",
+  "configs_sha256": "3027abad73d1bd8cd7f3b393cc0aeb1a4af28a3f78d2db14587ee36008ffadba",
+  "system_sha256": "98976d515ba6aea75e48d7010ba2a69de24f8d83c379a58c43e978c63523aed0",
+  "runner_sha256": "070e8268f58a2329b57980b5ed0beffe1d92bd24721da3da7030319836ecf0f7"
+}
