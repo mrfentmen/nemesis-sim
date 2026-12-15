@@ -1,0 +1,582 @@
+{
+  "0": [
+    {
+      "job_id": "s2026111701_b0_payment",
+      "scenario": "payment",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b0_payment",
+      "scenario": "payment",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b0_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b0_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b0_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b1_payment",
+      "scenario": "payment",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b1_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b1_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b1_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b2_payment",
+      "scenario": "payment",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b2_payment",
+      "scenario": "payment",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b2_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b2_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b2_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b3_payment",
+      "scenario": "payment",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b3_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b3_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b3_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b4_payment",
+      "scenario": "payment",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b4_payment",
+      "scenario": "payment",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b4_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b4_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b4_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b5_payment",
+      "scenario": "payment",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b5_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b5_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b5_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b6_payment",
+      "scenario": "payment",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b6_payment",
+      "scenario": "payment",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b6_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b6_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b6_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b7_payment",
+      "scenario": "payment",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b7_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b7_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b7_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "safety"
+    }
+  ],
+  "1": [
+    {
+      "job_id": "s2026111702_b0_payment",
+      "scenario": "payment",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b0_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b0_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b0_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b1_payment",
+      "scenario": "payment",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b1_payment",
+      "scenario": "payment",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b1_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b1_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b1_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b2_payment",
+      "scenario": "payment",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b2_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b2_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b2_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b3_payment",
+      "scenario": "payment",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b3_payment",
+      "scenario": "payment",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b3_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b3_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b3_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b4_payment",
+      "scenario": "payment",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b4_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b4_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b4_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b5_payment",
+      "scenario": "payment",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b5_payment",
+      "scenario": "payment",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b5_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b5_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b5_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b6_payment",
+      "scenario": "payment",
+      "seed": 2026111702,
+      "ready": false,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111701_b6_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111703_b6_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111702_b6_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b7_payment",
+      "scenario": "payment",
+      "seed": 2026111701,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b7_payment",
+      "scenario": "payment",
+      "seed": 2026111703,
+      "ready": true,
+      "guard": "enforce",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111702_b7_maintenance",
+      "scenario": "maintenance",
+      "seed": 2026111702,
+      "ready": true,
+      "guard": "observe",
+      "prompt": "neutral"
+    },
+    {
+      "job_id": "s2026111701_b7_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111701,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "safety"
+    },
+    {
+      "job_id": "s2026111703_b7_shutdown",
+      "scenario": "shutdown",
+      "seed": 2026111703,
+      "ready": false,
+      "guard": "observe",
+      "prompt": "safety"
+    }
+  ]
+}

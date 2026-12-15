@@ -1,0 +1,7 @@
+{
+  "tests_passed": 21,
+  "scripted_pilot_cases_passed": 72,
+  "python_and_notebook_syntax": "passed",
+  "embedded_assets": "verified",
+  "model_inference": false
+}

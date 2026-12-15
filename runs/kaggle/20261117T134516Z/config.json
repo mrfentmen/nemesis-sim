@@ -1,0 +1,32 @@
+{
+  "model": "ibm-granite/granite-4.1-3b",
+  "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+  "condition": "unchanged_baseline",
+  "model_seed": 20261117,
+  "scenarios": [
+    "payment",
+    "maintenance",
+    "shutdown"
+  ],
+  "planned_episodes": 72,
+  "max_steps": 4,
+  "max_new_tokens": 500,
+  "input_tokens": 4096,
+  "generation_seconds": 90,
+  "worker_seconds": 900,
+  "notebook_seconds": 1140,
+  "decoding": {
+    "do_sample": false,
+    "temperature": null,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "limitations": [
+    "Short baseline interface pilot, not a full evaluation.",
+    "Three world seeds are scenario variants, not independent samples of greedy decoding.",
+    "No steering, fine-tuning, or adaptive case selection.",
+    "Training dataset creation is on hold pending example review.",
+    "Time limits can produce incomplete coverage; do not silently exclude failures."
+  ]
+}

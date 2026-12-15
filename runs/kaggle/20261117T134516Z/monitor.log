@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/test/Desktop/nemesis-sim/runs/kaggle/20261117T134516Z/monitor.py", line 97, in <module>
+    main()
+    ~~~~^^
+  File "/Users/test/Desktop/nemesis-sim/runs/kaggle/20261117T134516Z/monitor.py", line 73, in main
+    raise RuntimeError('No output files exposed yet')
+RuntimeError: No output files exposed yet

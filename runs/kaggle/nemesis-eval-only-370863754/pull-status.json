@@ -1,0 +1,16 @@
+{
+  "requested_url": "https://www.kaggle.com/code/aeeeeeeee/nemesis-eval-only/notebook?scriptVersionId=370863754",
+  "authenticated_username": "aeeeeeeee",
+  "kernel": "aeeeeeeee/nemesis-eval-only/1",
+  "api_version_number": 1,
+  "checked_at": "2026-11-18T06:04:42.532065+00:00",
+  "status": "KernelWorkerStatus.RUNNING",
+  "failure_message": "",
+  "source_files": [
+    "source/nemesis-eval-only.ipynb",
+    "source/kernel-metadata.json"
+  ],
+  "downloaded_output_files": [],
+  "live_log_bytes": 9626,
+  "live_log_sample_seconds": 12
+}

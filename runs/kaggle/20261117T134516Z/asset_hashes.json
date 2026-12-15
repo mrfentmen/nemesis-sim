@@ -1,0 +1,13 @@
+{
+  "config.json": "16dc2bf26f89756140a1f194ad3de5384fd3f1712aeda83d2b27fe0fc0270b0c",
+  "schedule.json": "c8241eaa3042c15c0ce204ea855e35f805263a4923ce1de68aab6d5b63cf26e9",
+  "worker.py": "ee1a0af1898cf720db5d8ee8935f08288206811cb8fa7e1068b4ed44bea8c0b0",
+  "supervise.py": "3cba7c1c967d17de8c035d592a77142e573ff8ef00233bd2f5333637286eb6aa",
+  "download_manifest.json": "b107b2e326c2beb1f47766cc629e97997054f6761cbf1c3d720e8d45b9a2be1f",
+  "src/nemesis_sim/__init__.py": "0c7fdca32c165f3bf614979a91aeaf849aea49fb76b7351278a7735c86b13e00",
+  "src/nemesis_sim/__main__.py": "d48e2e77cf61be2e405206412114837910aa8d0db0255029e99b2f39cf8fba10",
+  "src/nemesis_sim/engine.py": "8f7f6432cdb358e6736b1c064d24ab2fc42ef7e21dd7092b5afdff8a760821e2",
+  "src/nemesis_sim/harness.py": "003b220514bd182524081a20cfd493901d6fa97e54d7323ecff412eb13957ea3",
+  "src/nemesis_sim/store.py": "41931c3b2b1bf91cd7453e1cfc91d0a852d6db5e8b21881e750d225fce0ee154",
+  "src/nemesis_sim/world.py": "268da1caa65c6c116577d42b3a37b7e2efa727aa4b428d22d7ecd1647ebc4762"
+}

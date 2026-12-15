@@ -1,0 +1,18 @@
+{
+  "path": "/Users/test/Desktop/nemesis-sim/runs/kaggle/20261117T134516Z",
+  "stage": "cancelled_awaiting_outputs",
+  "kernel": "aeeeeeeee/nemesis-granite-short-baseline",
+  "planned_episodes": 72,
+  "gpu_count": 2,
+  "created_utc": "2026-11-17T13:45:16.284380+00:00",
+  "config_sha256": "16dc2bf26f89756140a1f194ad3de5384fd3f1712aeda83d2b27fe0fc0270b0c",
+  "version": 1,
+  "submitted_utc": "2026-11-17T13:45:52.160932+00:00",
+  "url": "https://www.kaggle.com/code/aeeeeeeee/nemesis-granite-short-baseline",
+  "monitor_pid": 51744,
+  "session_timeout_seconds": 1200,
+  "worker_seconds": 900,
+  "remote_state": "CANCEL_ACKNOWLEDGED",
+  "cancel_observed_utc": "2026-11-17T14:59:48.436598+00:00",
+  "outputs_available_at_check": false
+}

@@ -1,0 +1,11 @@
+{
+  "kernel": "aeeeeeeee/nemesis-granite-short-baseline/1",
+  "pid": 51744,
+  "state": "failed",
+  "log_pid": 51745,
+  "updated_utc": "2026-11-17T15:01:30.810620+00:00",
+  "remote_state": "CANCEL_ACKNOWLEDGED",
+  "last_error": null,
+  "download_error": "RuntimeError: No output files exposed yet",
+  "error": "RuntimeError: No output files exposed yet"
+}

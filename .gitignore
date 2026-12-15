@@ -8,11 +8,11 @@ __pycache__/
 !.env.example
 .kaggle/
 kaggle.json
-runs/
 dist/
 build/
-/experiments/kaggle_pilot/active_launch.json
 
 # local LoRA adapters (large weights)
-nemesis_llama_lora/
-nemesis_lora_base/
+
+# unsplit original weights (repo carries .part* chunks)
+nemesis_llama_lora/adapter_model.safetensors
+nemesis_lora_base/adapter_model.safetensors
